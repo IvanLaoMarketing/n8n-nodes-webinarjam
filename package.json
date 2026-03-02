@@ -1,0 +1,64 @@
+{
+  "name": "@ivanlaomarketing/n8n-nodes-webinarjam",
+  "version": "1.0.0",
+  "description": "n8n community node for WebinarJam — Register attendees, list webinars, get registrants and automate your webinar workflows. Built by Ivan Lao (@ivanlaomarketing) - Marketing Automation Specialist & Make Certified Partner.",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "webinarjam",
+    "webinar",
+    "marketing-automation",
+    "registration",
+    "automation",
+    "ivanlaomarketing"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/ivanlaomarketing/n8n-nodes-webinarjam#readme",
+  "author": {
+    "name": "Ivan Lao",
+    "email": "info@laoivan.com",
+    "url": "https://laoivan.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ivanlaomarketing/n8n-nodes-webinarjam.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ivanlaomarketing/n8n-nodes-webinarjam/issues"
+  },
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc && gulp build:icons",
+    "dev": "tsc --watch",
+    "format": "prettier nodes credentials --write",
+    "lint": "eslint nodes credentials",
+    "lintfix": "eslint nodes credentials --fix",
+    "prepublishOnly": "npm run build && npm run lint"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/WebinarJamApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/WebinarJam/WebinarJam.node.js",
+      "dist/nodes/WebinarJam/WebinarJamTrigger.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^18.16.16",
+    "@typescript-eslint/eslint-plugin": "^6.21.0",
+    "@typescript-eslint/parser": "^6.21.0",
+    "eslint-plugin-n8n-nodes-base": "^1.16.1",
+    "gulp": "^4.0.2",
+    "n8n-workflow": "*",
+    "prettier": "^3.0.3",
+    "typescript": "~5.1.6"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}

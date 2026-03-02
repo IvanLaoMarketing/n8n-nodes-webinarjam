@@ -1,0 +1,21 @@
+{
+	"node": "n8n-nodes-webinarjam.webinarJam",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing"],
+	"subcategories": {
+		"Marketing": ["Webinar", "Lead Management"]
+	},
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/ivanlaomarketing/n8n-nodes-webinarjam#readme"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/ivanlaomarketing/n8n-nodes-webinarjam#readme"
+			}
+		]
+	}
+}

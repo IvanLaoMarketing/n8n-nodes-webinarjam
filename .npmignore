@@ -1,0 +1,13 @@
+src/
+nodes/**/*.ts
+credentials/**/*.ts
+**/*.test.ts
+**/*.spec.ts
+.eslintrc.js
+.prettierrc.js
+tsconfig.json
+.github/
+docs/
+CLAUDE.md
+*.log
+node_modules/
